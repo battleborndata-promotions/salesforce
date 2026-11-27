@@ -1,0 +1,47 @@
+<template>
+    <div class="slds-p-around_medium">
+
+        <h2 class="slds-text-heading_small slds-m-bottom_x-small">
+            Manage incoming mail
+        </h2>
+
+        <p class="slds-text-body_small slds-text-color_weak slds-m-bottom_medium">
+            Find a recipient and update their mail availability.
+        </p>
+
+        <!-- Search for an enrolled recipient -->
+        <lightning-record-picker label="Find Recipient" placeholder="Search recipients by name"
+            object-api-name="recipient__c" onchange={handleRecipientChange}>
+        </lightning-record-picker>
+
+        <!-- Display only when a recipient is selected -->
+        <template lwc:if={selectedRecordId}>
+
+            <div class="slds-box slds-m-top_medium">
+
+                <h3 class="slds-text-heading_small">
+                    {selectedRecipientName}
+                </h3>
+
+                <p class="slds-m-top_small">
+                    Current status: {mailStatusText}
+                </p>
+
+                <div class="slds-m-top_medium">
+
+                    <lightning-button label="Mail Received" variant="brand" onclick={handleMailReceived}
+                        disabled={disableReceived}>
+                    </lightning-button>
+
+                    <lightning-button label="Mail Collected" variant="neutral" onclick={handleMailCollected}
+                        disabled={disableCollected} class="slds-m-left_small">
+                    </lightning-button>
+
+                </div>
+
+            </div>
+
+        </template>
+
+    </div>
+</template>

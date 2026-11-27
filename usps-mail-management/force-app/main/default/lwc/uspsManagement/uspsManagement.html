@@ -1,0 +1,25 @@
+<template>
+    <section class="workspace">
+        <header class="workspace-header slds-m-bottom_large">
+            <lightning-icon icon-name="standard:email" size="medium" alternative-text="Mail">
+            </lightning-icon>
+
+            <div class="heading-text">
+                <h1>USPS Management</h1>
+                <p>Private shelter mail desk</p>
+            </div>
+        </header>
+
+        <lightning-tabset variant="default" active-tab-value="enroll">
+
+            <lightning-tab label="Enroll Recipient" value="enroll">
+                <c-enroll-recipient></c-enroll-recipient>
+            </lightning-tab>
+
+            <lightning-tab label="Manage Parcels" value="manage">
+                <c-manage-parcels></c-manage-parcels>
+            </lightning-tab>
+
+        </lightning-tabset>
+    </section>
+</template>

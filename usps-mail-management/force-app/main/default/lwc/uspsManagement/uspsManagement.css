@@ -1,0 +1,26 @@
+.workspace {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background: var(--slds-g-color-surface-1, #fff);
+    border: 1px solid var(--slds-g-color-border-1, #dddbda);
+    border-radius: 0.75rem;
+}
+
+.workspace-header {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.heading-text h1 {
+    font-size: 1.5rem;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.heading-text p {
+    margin-top: 0.15rem;
+    color: var(--slds-g-color-on-surface-2, #5c5c5c);
+    font-size: 0.875rem;
+}

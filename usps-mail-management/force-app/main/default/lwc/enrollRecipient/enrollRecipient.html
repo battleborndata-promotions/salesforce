@@ -1,0 +1,27 @@
+<template>
+    <div class="slds-p-around_medium">
+
+        <h2 class="slds-text-heading_small slds-m-bottom_x-small">
+            Enroll a new recipient
+        </h2>
+
+        <p class="slds-text-body_small slds-text-color_weak slds-m-bottom_medium">
+            Enter the name used for incoming mail. Salesforce generates the internal identifier automatically.
+        </p>
+
+        <lightning-record-edit-form object-api-name="recipient__c" onsubmit={handleSubmit} onsuccess={handleSuccess}
+            onerror={handleError}>
+
+            <lightning-messages></lightning-messages>
+
+            <lightning-input-field field-name="Name" required>
+            </lightning-input-field>
+
+            <div class="slds-m-top_medium">
+                <lightning-button type="submit" label="Enroll Recipient" variant="brand" disabled={isSaving}>
+                </lightning-button>
+            </div>
+
+        </lightning-record-edit-form>
+    </div>
+</template>
